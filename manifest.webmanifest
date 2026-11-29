@@ -1,0 +1,17 @@
+{
+  "name": "Pulso · Saúde",
+  "short_name": "Pulso",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#222b29",
+  "theme_color": "#203a36",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
